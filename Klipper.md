@@ -22,7 +22,10 @@ https://makerme.blog/posts/installing-klipper-on-sapphire-plus/
 # ADXL345 Accelerometer 3 Axis for Input Shaping
 
 https://www.klipper3d.org/Measuring_Resonances.html
+
 https://klipper.discourse.group/t/raspberry-pi-pico-adxl345-portable-resonance-measurement/1757
+
+https://www.klipper3d.org/RPi_microcontroller.html
 
 
 ![adxl345](https://dub01pap001files.storage.live.com/y4mROOQ76YzddvTdy7JJO3vwqh1z2vBvetVXSAs3LEn1r8_AjMRYcA4ukToiXo-IPlL0wXIut02zD8kvOOeOaAV0pY4CuaS5PjvUV_ggUGe4bOf749XkgPkidgktkRr8amBn6l0EkBN1c49hSo3a1n3DieD4yPnjbgz5KpB_ZVMJu2NorWaNqlQyFTicuC6VvWY?width=1024&height=550&cropmode=none)
