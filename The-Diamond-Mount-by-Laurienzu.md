@@ -5,16 +5,18 @@ https://linktr.ee/laurienzudesign
 Download
 https://cults3d.com/en/3d-model/various/the-diamond-mount-direct-drive-hotend-mount-for-v6-nf-smart-dragon-dragonfly-zodiac-bmo-and-more-sapphire-pro-sp-3-plus-sp-5-printers-laurienzudesign-2
 
-Marlin-Firmware
+# Marlin-Firmware by Laurienzu
 https://github.com/laurienzu/Marlin/tree/Two-Trees-SP-3-SP-5
 
-The Diamond Mount Assembly Guide by Laurienzu
+# The Diamond Mount Assembly Guide
 https://docs.google.com/presentation/d/1-Ee2e8QgYi-yDCYDKD2s8ehqo0UsH6LD/edit#slide=id.p32
 
-General TwoTrees SP-3 SP-5 Suggested Upgrades + Diamond needed parts
+# Suggested Upgrades + Diamond needed parts
 
 https://docs.google.com/spreadsheets/d/1BW-cE3cIfOesapLvuGciVe0dl3kaHlzK0vwRGYZZXz4/edit#gid=152074595
 
+
+# Diamond VS EVA
 
 ![diamond_vs_eva_link](https://dub01pap001files.storage.live.com/y4mtM4_ZS4xMjQ2hnCVk_75TG1C-F_DMq-yaGUCO0s2R3PG6QgkMsrv51cowrGlaInpfLv4WvhQPw0THt6SosN_SbSH9kOkpbZOxkUoHz6gCGgKS_kmBBfyAUSWdfpsWrDTPnRDHahoOML3QlRbNuDkbqZPv009NnfRydii_xiXvaZ92tjt5GmomE_PDyL8oXGl?width=660&height=536&cropmode=none)
 
