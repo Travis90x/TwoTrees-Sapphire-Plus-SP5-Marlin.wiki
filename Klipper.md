@@ -16,3 +16,7 @@ Installing Klipper on Sapphire Plus (SP-5)
 https://3dprintbeginner.com/how-to-install-klipper-on-sapphire-plus/
 
 https://makerme.blog/posts/installing-klipper-on-sapphire-plus/
+
+# ADXL345 Accelerometer 3 Axis for Input Shaping
+
+https://www.klipper3d.org/Measuring_Resonances.html
