@@ -62,7 +62,7 @@ ACCELEROMETER_QUERY
 
   cs_pin: RP2040:gpio1
 
-# axes_map: x,z,y
+  axes_map: x,z,y
 
 [resonance_tester]
 
