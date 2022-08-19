@@ -18,8 +18,9 @@ https://3dprintbeginner.com/how-to-install-klipper-on-sapphire-plus/
 https://makerme.blog/posts/installing-klipper-on-sapphire-plus/
 
 
-# RP2040-Zero as secondary mcu (TVbox + priter board like Robin Nano + Raspberry Pico clone)
-  (to find correct usb serial XXXXXXXXXXXX, type in terminal: ls /dev/serial/by-id/*)
+# RP2040-Zero as secondary mcu 
+(TVbox + printer board like Robin Nano + Raspberry Pico clone)
+ to find correct usb serial XXXXXXXXXXXX, type in terminal: ls /dev/serial/by-id/*)
 
     [mcu RP2040]
       serial: /dev/serial/by-id/usb-Klipper_rp2040_XXXXXXXXXXXX-if00 
