@@ -1,10 +1,10 @@
-# Compare with other Printers
+# # Compare with other Printers
 
 https://travis90x.altervista.org/stampanti-3d-boards-comparazione-2021/
 
-# MODS
+# # MODS
 
-# Dryer DIY: cheap version
+## # Dryer DIY: cheap version
 
 https://www.youtube.com/watch?v=APSLy4t9weI&t=1308s
 
