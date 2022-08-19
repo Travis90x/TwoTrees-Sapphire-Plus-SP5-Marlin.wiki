@@ -1,4 +1,4 @@
-### Welcome to the TwoTrees-Sapphire-Plus-SP5 wiki!
+Welcome to the TwoTrees-Sapphire-Plus-SP5 wiki!
 
 ## Compare with other Printers
 
