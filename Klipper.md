@@ -27,7 +27,7 @@ https://makerme.blog/posts/installing-klipper-on-sapphire-plus/
       baud: 115200  # Default value, otherise 250000
       restart_method: command
 
-# Neopixel RP2040-Zero
+## Neopixel RP2040-Zero
 
     [neopixel pico_led]
       pin: RP2040:gpio16
@@ -38,11 +38,11 @@ https://makerme.blog/posts/installing-klipper-on-sapphire-plus/
       initial_GREEN: 0.0
 
 
-# Klipper NeoPixel Templates
+### Klipper NeoPixel Templates
 https://github.com/digitalninja-ro/klipper-neopixel
 
 
-# ADXL345 Accelerometer 3 Axis for Input Shaping
+## ADXL345 Accelerometer 3 Axis for Input Shaping
 
 Command in Klipper: 
     ACCELEROMETER_QUERY
