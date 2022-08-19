@@ -52,6 +52,26 @@ https://github.com/digitalninja-ro/klipper-neopixel
 
 # ADXL345 Accelerometer 3 Axis for Input Shaping
 
+Command in Klipper: 
+ACCELEROMETER_QUERY
+(only on the first time you will got an error)
+
+[adxl345]
+
+  spi_bus: spi0a
+
+  cs_pin: RP2040:gpio1
+
+# axes_map: x,z,y
+
+[resonance_tester]
+
+  accel_chip: adxl345
+
+  probe_points:
+
+    155, 155, 20  # an example
+
 https://www.klipper3d.org/Measuring_Resonances.html
 
 https://klipper.discourse.group/t/raspberry-pi-pico-adxl345-portable-resonance-measurement/1757
