@@ -22,20 +22,29 @@ https://makerme.blog/posts/installing-klipper-on-sapphire-plus/
   (to find correct usb serial XXXXXXXXXXXX, type in terminal: ls /dev/serial/by-id/*)
 
 [mcu RP2040]
+
   serial: /dev/serial/by-id/usb-Klipper_rp2040_XXXXXXXXXXXX-if00 
 
   baud: 115200  # Default value, otherise 250000
+
   restart_method: command
 
 # Neopixel RP2040-Zero
 
 [neopixel pico_led]
+
   pin: RP2040:gpio16
+
   chain_count:   1 #how many led
+
   color_order: RGB
+
   initial_RED: 0.0
+
   initial_BLUE: 0.0
+
   initial_GREEN: 0.0
+
 
 # Klipper NeoPixel Templates
 https://github.com/digitalninja-ro/klipper-neopixel
