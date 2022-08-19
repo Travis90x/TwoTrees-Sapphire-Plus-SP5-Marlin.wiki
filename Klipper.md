@@ -1,7 +1,23 @@
-# Install Klipper on Android TV Box
-https://github.com/Travis90x/Klipper-for-Android-TVBox-Allwinner-H6-SOC
+# Armbian with Klipper on Allwinner Android TVBOX T95 max / Tanix TX6
 
-# Klipper-for-TwoTrees-Sapphire-Plus-SP5
+https://www.amazon.it/gp/product/B07PK8B4SH
+
+## Image of Armbian with Klipper by Giuseppe Di Resta
+
+https://klippertv.altervista.org
+
+### Ready2Go klippertv
+
+https://gofile.io/d/apOP6X
+
+Others
+https://disk.yandex.ru/d/NdhF0c0iM0TnzQ/ArmbianTV/20211203?w=1
+https://github.com/awawa-dev/build/releases/tag/v2022.03.08
+https://forum.armbian.com/topic/16600-t95-allwinner-h616-armbian/
+
+
+
+## Klipper-for-TwoTrees-Sapphire-Plus-SP5
 
 Klipper printer-twotrees-sapphire-plus-sp-5-v1-2020.cfg
 https://github.com/Klipper3d/klipper/blob/master/config/printer-twotrees-sapphire-plus-sp-5-v1-2020.cfg
@@ -11,7 +27,7 @@ Generic
 https://github.com/Klipper3d/klipper/blob/master/config/generic-mks-robin-nano-v1.cfg
 
 
-Installing Klipper on Sapphire Plus (SP-5)
+## Installing Klipper on Sapphire Plus (SP-5)
 
 https://3dprintbeginner.com/how-to-install-klipper-on-sapphire-plus/
 
