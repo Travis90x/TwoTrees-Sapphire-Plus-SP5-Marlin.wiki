@@ -40,7 +40,7 @@ https://makerme.blog/posts/installing-klipper-on-sapphire-plus/
 
     [mcu RP2040]
       serial: /dev/serial/by-id/usb-Klipper_rp2040_XXXXXXXXXXXX-if00 
-      baud: 115200  # Default value, otherise 250000
+      baud: 115200  # Default value, otherwise choose 250000
       restart_method: command
 
 ## Neopixel RP2040-Zero
@@ -62,12 +62,13 @@ https://github.com/digitalninja-ro/klipper-neopixel
 
 Command in Klipper: 
     ACCELEROMETER_QUERY
+
 (only on the first time you will got an error)
 
     [adxl345]
       spi_bus: spi0a
       cs_pin: RP2040:gpio1
-      axes_map: x,z,y
+      axes_map: x,z,y #use for affluenza mounted with inverted axis
 
     [resonance_tester]
       accel_chip: adxl345
