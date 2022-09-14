@@ -8,6 +8,8 @@ https://klippertv.altervista.org
 
 ## Armbian images
 
+https://github.com/ophub/amlogic-s9xxx-armbian
+
 https://users.armbian.com/balbes150/
 
 https://github.com/smlinux/armbian-tanix-tx6/releases
