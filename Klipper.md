@@ -3,18 +3,20 @@
 https://www.amazon.it/gp/product/B07PK8B4SH
 
 ## Image of Armbian with Klipper by Giuseppe Di Resta
-
+Klipperscreen with working HDMI display 
 https://klippertv.altervista.org
 
 ## Armbian images
+
+https://github.com/smlinux/armbian-tanix-tx6/releases
+
+https://github.com/awawa-dev/build/releases
 
 https://forum.armbian.com/topic/16600-t95-allwinner-h616-armbian/
 
 https://mega.nz/folder/j9QSDQSQ#6WpasOlbZYIInfw6yo4phQ
 
 https://disk.yandex.ru/d/NdhF0c0iM0TnzQ?w=1
-
-https://github.com/awawa-dev/build/releases
 
 https://disk.yandex.ru/d/0a41swJcEAZ0SQ?w=1
 
