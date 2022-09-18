@@ -49,6 +49,13 @@ https://makerme.blog/posts/installing-klipper-on-sapphire-plus/
 
 # ADXL345 - RP4020 - Neopixel
 
+cd ~/klipper/
+make menuconfig
+Select Micro controller -> RP2040
+Comunication interface -> USB
+Q to exit Y to save
+make
+
 https://github.com/Travis90x/TwoTrees-Sapphire-Plus-SP5/tree/2.1.x/Klipper-Firmware
 
 ### Klipper NeoPixel Templates
