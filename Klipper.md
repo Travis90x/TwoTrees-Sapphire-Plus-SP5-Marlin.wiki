@@ -47,13 +47,13 @@ https://makerme.blog/posts/installing-klipper-on-sapphire-plus/
 
 
 
-### Klipper NeoPixel Templates
-
-https://github.com/digitalninja-ro/klipper-neopixel
-
 # ADXL345 - RP4020 - Neopixel
 
 https://github.com/Travis90x/TwoTrees-Sapphire-Plus-SP5/tree/2.1.x/Klipper-Firmware
+
+### Klipper NeoPixel Templates
+
+https://github.com/digitalninja-ro/klipper-neopixel
 
 ## RP2040-Zero as secondary mcu and Neopixel
 
