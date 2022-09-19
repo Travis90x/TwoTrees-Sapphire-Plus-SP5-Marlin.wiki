@@ -16,10 +16,13 @@ https://github.com/ophub/amlogic-s9xxx-armbian
 https://users.armbian.com/balbes150/
 
 Armbian_22.11.0-trunk-20220915-15_Tanix-tx6 (T95 Max Soc Allwinner H6)
+
 https://github.com/smlinux/armbian-tanix-tx6/releases
+git clone https://github.com/smlinux/armbian-tanix-tx6.git -b tx6
 
 Armbian_22.05.0-trunk_Tanix-tx6  (T95 Max Soc Allwinner H6)
 https://github.com/awawa-dev/build/releases
+git clone https://github.com/awawa-dev/build.git -b tanix
 
 https://forum.armbian.com/topic/16600-t95-allwinner-h616-armbian/
 
