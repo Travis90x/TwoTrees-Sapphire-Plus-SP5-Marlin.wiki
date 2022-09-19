@@ -10,12 +10,15 @@ https://klippertv.altervista.org
 
 https://github.com/armbian/build
 
+Amlogic S9xxx (a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, etc.)
 https://github.com/ophub/amlogic-s9xxx-armbian
 
 https://users.armbian.com/balbes150/
 
+Armbian_22.11.0-trunk-20220915-15_Tanix-tx6 (T95 Max Soc Allwinner H6)
 https://github.com/smlinux/armbian-tanix-tx6/releases
 
+Armbian_22.05.0-trunk_Tanix-tx6  (T95 Max Soc Allwinner H6)
 https://github.com/awawa-dev/build/releases
 
 https://forum.armbian.com/topic/16600-t95-allwinner-h616-armbian/
