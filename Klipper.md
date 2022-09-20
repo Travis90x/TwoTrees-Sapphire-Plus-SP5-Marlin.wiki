@@ -70,6 +70,8 @@ https://github.com/digitalninja-ro/klipper-neopixel
 
 ## Klipper RPi microcontroller - flash firmware
 
+https://klipper.discourse.group/t/help-flashing-klipper-to-adafruit-feather-rp2040/3146/4
+
 ![RP2040](https://dub01pap001files.storage.live.com/y4mja4bCTWE7XKYPes-TF_nPqy7fmIVRnCpN68vcIO_7m_UUy25Zfq__gb6F60uR3WRSSfyI30FODIHR_5DK2GAu2pOhBqo8G8Ve-zzr5LAVH0on6Fb2A_t7yr-39l988KbelhboCm5v3pO8ZKnsJX1pCA4lq0RvjwkJMjvIOgmbR7bQE34xgP1fe51PG9CCyBq?width=781&height=1452&cropmode=none)
 
 
