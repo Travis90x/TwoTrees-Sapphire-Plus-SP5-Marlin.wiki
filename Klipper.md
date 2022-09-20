@@ -116,4 +116,7 @@ otherwise, to use text envirnoment with and Klipperscreen on Android Smatphone:
 
 `sudo systemctl set-default multi-user.target`
 
+otherwise try to uninstall xserver-xorg-video-fbturbo
+
+https://github.com/jordanruthe/KlipperScreen/issues/729
 
