@@ -99,3 +99,21 @@ https://www.klipper3d.org/Measuring_Resonances.html
 ![ADXL345_RP4020](https://dub01pap001files.storage.live.com/y4mbyKgSxpsTJOKh0bNi1_yDFcTyLpyhM2GWWuWQriXEeu4FaKGBUOKrUtDFcNDLtxx3LlkDI2l4MIKxq8miDGla-wMsuOAyZLqq6OLsj2CnK9LhogGMkH0L0SL7lFVwZ2J9I-f4mmpnukfnQUOvUu7P23GJIauCJwKRNR9_lA-kGr8lXM8HSJRnfvdTL-6s1mX?width=599&height=660&cropmode=none)
 
 
+## Klipperscreen tips
+
+If install Klipperscreen with Kiauh on TVBOX Allwinner H6
+
+delete \etc\X11\xorg.conf.d\50-fbturbo.conf\50-fbturbo.conf
+
+and leave inalterate 01-armbian-defaults.conf
+
+
+If you want use desktop environment on HDMI and Klipperscreen on Android Smatphone:
+
+`sudo systemctl set-default graphical.target`
+
+otherwise, to use text envirnoment with and Klipperscreen on Android Smatphone:
+
+`sudo systemctl set-default multi-user.target`
+
+
