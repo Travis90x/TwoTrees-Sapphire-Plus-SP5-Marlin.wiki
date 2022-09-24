@@ -37,6 +37,9 @@ https://klipper.discourse.group/t/raspberry-pi-pico-adxl345-portable-resonance-m
 ###  ADXL345 pinout
 ![ADXL345_pinout](https://dub01pap001files.storage.live.com/y4mKxhwHVDSZLjzOQcg5WlnUhuhdurpEAQ6HTXmlfnY9xxaveY89mcY_HXsd2Bqhqn3jMvKN4GiZ0mJW8cHS5uFaO0H3vk9vf4c9uaF_c7d-NQMQF5Qy3ZCw_0cMAI8Kscw01p4HFWRZJnKZ0gYU2VPkLoKZ2yTHXEZfI8lfd5Yzn0GwikAys0azAwTvgvKQgVk?width=1280&height=687&cropmode=none)
 
+![Other_ADXL345_pinout](https://dub01pap001files.storage.live.com/y4mX82kDgkQUm1MNeHPbfa30d2vsjIMKSnGvm91nneUkqDOJtahihaaOCah4XbumA4lQgPbQRmGchS7vSYl1pNf8qbYJTmCNxUHIjswSBxhuRZUtsK3_otco0XGkCo1OKhi513FmT55G10HXnQo9hIqKMM8PSj7L-g7rXPd0x45s4c1rNunWxF2ehNvtvdlrtGr?width=658&height=510&cropmode=none)
+
+
 ###  ADXL345 RP4020
 ![ADXL345_RP4020](https://dub01pap001files.storage.live.com/y4mbyKgSxpsTJOKh0bNi1_yDFcTyLpyhM2GWWuWQriXEeu4FaKGBUOKrUtDFcNDLtxx3LlkDI2l4MIKxq8miDGla-wMsuOAyZLqq6OLsj2CnK9LhogGMkH0L0SL7lFVwZ2J9I-f4mmpnukfnQUOvUu7P23GJIauCJwKRNR9_lA-kGr8lXM8HSJRnfvdTL-6s1mX?width=599&height=660&cropmode=none)
 
