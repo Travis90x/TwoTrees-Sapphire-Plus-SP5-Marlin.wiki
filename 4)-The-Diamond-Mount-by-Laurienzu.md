@@ -14,6 +14,11 @@ https://docs.google.com/presentation/d/1-Ee2e8QgYi-yDCYDKD2s8ehqo0UsH6LD/edit#sl
 
 https://docs.google.com/spreadsheets/d/1BW-cE3cIfOesapLvuGciVe0dl3kaHlzK0vwRGYZZXz4/edit#gid=152074595
 
+### [Sherpa_Mini-Extruder](https://github.com/Annex-Engineering/Sherpa_Mini-Extruder)
+Use version "bondtech inserts" to reuse the same inserts of Diamond mount (M3 ID - 5mm OD - 4mm L)
+
+![Diamond + Sherpa Mini](https://images.cults3d.com/3LICzD6QGZtKs7G2yebtZrvkNxk=/516x516/filters:format(webp)/https://files.cults3d.com/uploaders/18668251/illustration-file/6c6de48e-8c9e-424f-be52-7e6680354014/Rear.jpg)
+
 
 # Diamond VS EVA
 
