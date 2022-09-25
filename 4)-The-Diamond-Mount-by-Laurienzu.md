@@ -28,3 +28,7 @@ Use version "bondtech inserts" to reuse the same inserts of Diamond mount (M3 ID
 ![diamond_vs_eva_link2](https://dub01pap001files.storage.live.com/y4m1h7k8sBeWzj5Ly1z5oaTk3w5OqHdWywh0FymhTHEjVI_iKskJLohRBQzd_Voao0izV6iOKcjZgn8HmmnBwmyEr0nbv4B5WaeyJ9b77douUdoZlNMwUtEelA419pCY-5yWVL8axioFwaae3_3ZT822iaBt91CszmzdDByVshnx_jRcfGUieQgUX8fo08S-uB_?width=660&height=453&cropmode=none)
 
 ![diamond_vs_eva_link3](https://dub01pap001files.storage.live.com/y4ms7lW5-VXg4IhWb1b0TE0RRmKRNaaC7_oYX4rfsQnUh5481QDyaHKesWGG8ZvZFxo2lsJ51D0eLrNBJChbMKOc4SJvroqHaXE5qsqOi8B70poG2crLNQ7e2GXnIS3dYBt9IixIKabaFVlg8YV-hrMjcKFsXI8X4MX0YwCCCLqrk-TjS26N0VJtFZUOtXZIlTD?width=353&height=562&cropmode=none)
+
+# [Diamond mount Official Mainsail Theme](https://github.com/1npw/Lorenzo_Diamond_mount)
+
+![](https://user-images.githubusercontent.com/60906586/158918799-2cbb33f0-ae31-4b79-976a-afd88f311f28.jpg)
