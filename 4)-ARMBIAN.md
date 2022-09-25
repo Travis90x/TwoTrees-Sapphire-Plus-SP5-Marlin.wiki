@@ -39,4 +39,4 @@ https://disk.yandex.ru/d/NdhF0c0iM0TnzQ?w=1
 https://disk.yandex.ru/d/0a41swJcEAZ0SQ?w=1
 
 
-## [Armbian upgrade from buster to bullseye](https://forum.armbian.com/topic/19237-armbian-upgrade-from-buster-to-bullseye/)
+## Armbian [upgrade from buster to bullseye](https://forum.armbian.com/topic/19237-armbian-upgrade-from-buster-to-bullseye/)
