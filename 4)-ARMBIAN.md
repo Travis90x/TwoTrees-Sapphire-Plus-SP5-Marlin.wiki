@@ -1,6 +1,8 @@
-## Armbian with Klipper on Allwinner Android TVBOX T95 max / Tanix TX6
+## Armbian with Klipper on [Allwinner Android TVBOX T95 max / Tanix TX6](https://www.amazon.it/gp/product/B07PK8B4SH)
 
-https://www.amazon.it/gp/product/B07PK8B4SH
+
+
+![](https://m.media-amazon.com/images/I/61KcKc5a40L._AC_SX522_.jpg)
 
 ## Image of Armbian with Klipper by Giuseppe Di Resta
 Klipperscreen with working HDMI display 
