@@ -102,6 +102,8 @@ mount them below the bed support, not above: the weight of the bed must compress
 
 https://www.amazon.it/gp/product/B092QNQ3LK
 
-## Coupler fixed rigid
+## Coupler - fixed & rigid to replace the stock ones
 
 https://www.amazon.it/gp/product/B096G1GZH5
+
+![](https://m.media-amazon.com/images/I/613jR17SYxL._SX522_.jpg)
