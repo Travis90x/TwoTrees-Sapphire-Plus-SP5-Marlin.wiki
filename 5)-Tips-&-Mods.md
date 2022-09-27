@@ -90,13 +90,16 @@ in console check the last command, in my case:
 same result!
 
 
+
 ## Oldham Coupling by Mellow - [Amazon seller: POLISI3D](https://www.amazon.it/gp/product/B0B17QWTG2)
 
 mount them below the bed support, not above: the weight of the bed must compress them.
 
 ![](https://m.media-amazon.com/images/I/61OyRoosdTL._SX466_.jpg)
 
-
+Pleas norw: you cannot ABORT the TUNING_TOWER
+but try to insert during the test
+TUNING_TOWER COMMAND=SET_PRESSURE_ADVANCE PARAMETER=ADVANCE START=0 FACTOR=0
 
 ## Bearing - Ball - Double Metal - Flanged 
 
