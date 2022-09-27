@@ -19,6 +19,9 @@
 
 https://www.klipper3d.org/Pressure_Advance.html?h=pressu
 pressure_advance = <start> + <measured_height> * <factor>. 
+
+![PA](https://dub01pap001files.storage.live.com/y4mQEhAmXqloU27_h2JjQ5-SrejehCw5p2O41WxibgA-72k9asOUZHOy5wh9yNOAYkMPycks-BCX8NjRfpy4kA9q0MeXns3lM_ZdoF1kTRjNxOjL2_BbEatAMOtuQIoTwUgTTKkrvVqAhh2TSMeZ-5XwJH3t5EFddaCHviieD5slag0bDV1tqIBDxpWvo_RYi3T?width=549&height=800&cropmode=none)
+
 If the object of the testing is different from the one published on the klipper page
 follow these instructions:
 
