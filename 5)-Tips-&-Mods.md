@@ -113,4 +113,4 @@ https://www.amazon.it/gp/product/B096G1GZH5
 
 # Other Mods
 
-![](https://1drv.ms/u/s!Anu57qtY6GsqocBNp5H_VZmRWxGB5g?e=IRhMDU)
+[Album](https://1drv.ms/u/s!Anu57qtY6GsqocBNp5H_VZmRWxGB5g?e=IRhMDU)
