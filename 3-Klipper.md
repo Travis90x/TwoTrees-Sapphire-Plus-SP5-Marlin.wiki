@@ -13,15 +13,25 @@ https://github.com/Klipper3d/klipper/blob/master/config/generic-mks-robin-nano-v
 
 
 `cd klipper`
+
 `sudo make menuconfig`
+
 enable "extra low-level configuration setup"
+
 select the 28KiB bootloader, 
+
 and serial on USART3 PB11/PB10 communication.
+
 Note that the "make flash" command does not work with MKS Robin boards.# Note that the "make flash" command does not work with MKS Robin boards.
+
 So run...
+
 `sudo make`
+
 and run the following command:
+
 `python3 ./scripts/update_mks_robin.py out/klipper.bin out/Robin_nano.bin`
+
 Copy the file out/Robin_nano.bin to an SD card and then restart the printer with that SD card.
  
 
