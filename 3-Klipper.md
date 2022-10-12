@@ -47,3 +47,7 @@ https://makerme.blog/posts/installing-klipper-on-sapphire-plus/
 
 https://github.com/pappicio/plr-klipper
 
+## Klipper Splash Screen Creator
+
+https://github.com/pappicio/klipper-splash-creator/tree/main/WindowsApp1
+
