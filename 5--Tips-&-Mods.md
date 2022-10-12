@@ -114,3 +114,66 @@ https://www.amazon.it/gp/product/B096G1GZH5
 # Other Mods
 
 [Album](https://1drv.ms/u/s!Anu57qtY6GsqocBNp5H_VZmRWxGB5g?e=IRhMDU)
+
+
+# Filament
+
+### ASA:  
+
+Resistenza alla trazione (MPa)  50
+
+Allungamento a rottura(%)  30
+
+Resistenza alla flessione (MPa)  35
+
+Modulo di flessione (MPa)  4300
+
+Forza d'impatto IZOD (kJ/㎡)  19
+
+### ABS
+
+Resistenza alla trazione (MPa)  43
+
+Allungamento a rottura(%)  22
+
+Resistenza alla flessione (MPa)  66
+
+Modulo di flessione (MPa)  1177
+
+Forza d'impatto IZOD (kJ/㎡)  29
+
+### ABS+
+
+Resistenza alla trazione (MPa)  40
+
+Allungamento a rottura(%)  30
+
+Resistenza alla flessione (MPa)  68
+
+Modulo di flessione (MPa)  1203
+
+Forza d'impatto IZOD (kJ/㎡)  42
+
+### ABS MAX
+
+Resistenza alla trazione (MPa)  45
+
+Allungamento a rottura(%)  30
+
+Resistenza alla flessione (MPa)  58
+
+Modulo di flessione (MPa)  2400
+
+Forza d'impatto IZOD (kJ/㎡)  48
+
+### PA-CF
+
+Resistenza alla trazione (MPa)  140
+
+Allungamento a rottura(%)  10.61
+
+Resistenza alla flessione (MPa)  140
+
+Modulo di flessione (MPa)  4363
+
+Forza d'impatto IZOD (kJ/㎡)  18.67
