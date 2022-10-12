@@ -43,4 +43,7 @@ https://3dprintbeginner.com/how-to-install-klipper-on-sapphire-plus/
 https://makerme.blog/posts/installing-klipper-on-sapphire-plus/
 
 
+## A simple print recovery system for Klipper
+
+https://github.com/pappicio/plr-klipper
 
