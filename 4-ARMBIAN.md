@@ -18,7 +18,7 @@ https://github.com/ophub/amlogic-s9xxx-armbian
 
 https://users.armbian.com/balbes150/
 
-### Armbian_22.11.0-trunk-20220915-15_Tanix-tx6 (T95 Max Soc Allwinner H6)
+### Armbian Tanix-tx6 (compatible for T95 Max - Soc Allwinner H6)
 
 https://github.com/smlinux/armbian-tanix-tx6/releases
 
