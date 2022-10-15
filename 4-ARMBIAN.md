@@ -8,23 +8,30 @@
 Klipperscreen with working HDMI display 
 https://klippertv.altervista.org
 
-## Armbian images for other SOCs
+# Armbian images for other SOCs
 
 https://github.com/armbian/build
 
-### Amlogic S9xxx (a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, etc.)
+## Amlogic S9xxx (a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, etc.)
 
 https://github.com/ophub/amlogic-s9xxx-armbian
 
 https://users.armbian.com/balbes150/
 
-### Armbian Tanix-tx6 (compatible for T95 Max - Soc Allwinner H6)
+## Armbian Tanix-tx6 (compatible for T95 Max - Soc Allwinner H6)
 
+### Inovato
+
+https://www.inovato.net/Armbian/
+
+https://www.inovato.com/article/building-armbian
+
+### smlinux
 https://github.com/smlinux/armbian-tanix-tx6/releases
 
 `git clone https://github.com/smlinux/armbian-tanix-tx6.git -b tx6`
 
-### Armbian_22.05.0-trunk_Tanix-tx6  (T95 Max Soc Allwinner H6)
+### awawa
 
 https://github.com/awawa-dev/build/releases
 
