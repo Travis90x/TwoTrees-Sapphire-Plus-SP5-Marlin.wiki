@@ -25,7 +25,7 @@ At the end, to compile automatically with Xfce DE...
 
 `sudo ./compile.sh BOARD=aw-h6-tv BRANCH=current RELEASE=bullseye BUILD_MINIMAL=no BUILD_DESKTOP=yes KERNEL_ONLY=no KERNEL_CONFIGURE=no DESKTOP_ENVIRONMENT=xfce DESKTOP_ENVIRONMENT_CONFIG_NAME=config_base DESKTOP_APPGROUPS_SELECTED="browsers" COMPRESS_OUTPUTIMAGE=sha,gpg,img `
 
-to compile with Xfce DE...
+to compile with no DE, but using a terminal (like server)
 
 `sudo ./compile.sh BOARD=aw-h6-tv BRANCH=current RELEASE=bullseye BUILD_MINIMAL=no BUILD_DESKTOP=no KERNEL_ONLY=no KERNEL_CONFIGURE=no COMPRESS_OUTPUTIMAGE=sha,gpg,img `
 
