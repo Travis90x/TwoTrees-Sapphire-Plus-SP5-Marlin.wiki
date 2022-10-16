@@ -47,10 +47,24 @@ Select:
 * Select the Software you want, but you can add them later.
 * OK
 
+Disable Armbian firmware updates to prevent Linux kernels that don't support Ethernet and Wifi hardware
 
-To clean space
+`sudo armbian-config`
+
+Select "System", "Freeze" , then select 2x "Freeze"
+
+Now you can do:
+
+`sudo apt update && sudo apt upgrade`
+
+* Hardware used to compile
+
+Ubuntu Jammy 22.11 in Virtualbox (windows)
+
+To clean the space on the VM 
 
 `rm -rf ~/.local/share/Trash`
+
 
 # Armbian images for other SOCs
 
