@@ -29,7 +29,7 @@ Or to choose options manually
 
 `sudo ./compile.sh`
 
-* Select:
+Select:
 * Full OS Image for flashing
 * Do not change the kernel configuration
 * Show CSC/WIP/EOS/TVB
