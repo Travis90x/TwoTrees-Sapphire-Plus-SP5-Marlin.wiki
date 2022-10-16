@@ -36,6 +36,7 @@ Select:
 * I understand and agree
 * aw-h6-tv
 * Choose Kernel: current
+
   With "edge" WiFi will not work.
 * Choose "bullseye" ("jammy" is not yet tested)
   Choose:
