@@ -1,12 +1,45 @@
 ## Armbian with Klipper on [Allwinner Android TVBOX T95 max / Tanix TX6](https://www.amazon.it/gp/product/B07PK8B4SH)
 
-
-
 ![](https://m.media-amazon.com/images/I/61KcKc5a40L._AC_SX522_.jpg)
 
 ## Image of Armbian with Klipper by Giuseppe Di Resta
 Klipperscreen with working HDMI display 
 https://klippertv.altervista.org
+
+# How to compile
+`    sudo apt-get -y install git`
+    `mkdir tvbox`
+    `cd tvbox`
+    `git clone https://github.com/armbian/build`
+    `cd build`
+    `wget https://www.inovato.net/build/quadra-patches.zip`
+    `unzip quadra-patches`
+At the end to compile automatically
+
+`sudo ./compile.sh BOARD=aw-h6-tv BRANCH=current RELEASE=bullseye BUILD_MINIMAL=no BUILD_DESKTOP=yes KERNEL_ONLY=no KERNEL_CONFIGURE=no DESKTOP_ENVIRONMENT=xfce DESKTOP_ENVIRONMENT_CONFIG_NAME=config_base DESKTOP_APPGROUPS_SELECTED="browsers" COMPRESS_OUTPUTIMAGE=sha,gpg,img `
+
+Or to choose options manually
+`sudo ./compile.sh`
+
+* Select:
+* Full OS Image for flashing
+* Do not change the kernel configuration
+* Show CSC/WIP/EOS/TVB
+* I understand and agree
+* aw-h6-tv
+* Choose Kernel: current
+  With "edge" WiFi will not work.
+* Choose "bullseye" ("jammy" is not yet tested)
+  Choose:
+* "image with console interface" for terminale environment (use less ram/cpu)
+* "image with desktop environment" for DE (desktop environment).
+* XFCE (tested)
+* "base configuration"
+* Select the Software you want, but you can add them later.
+* OK
+
+To clean space
+`rm -rf ~/.local/share/Trash`
 
 # Armbian images for other SOCs
 
