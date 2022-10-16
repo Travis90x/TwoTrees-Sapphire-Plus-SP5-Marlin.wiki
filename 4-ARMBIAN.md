@@ -6,15 +6,22 @@
 Klipperscreen with working HDMI display 
 https://klippertv.altervista.org
 
-# How to compile
-`    sudo apt-get -y install git`
-    `mkdir tvbox`
-    `cd tvbox`
-    `git clone https://github.com/armbian/build`
-    `cd build`
-    `wget https://www.inovato.net/build/quadra-patches.zip`
-    `unzip quadra-patches`
-At the end to compile automatically
+## How to compile
+`sudo apt-get -y install git`
+
+`mkdir tvbox`
+
+`cd tvbox`
+
+`git clone https://github.com/armbian/build`
+
+`cd build`
+
+`wget https://www.inovato.net/build/quadra-patches.zip`
+
+`unzip quadra-patches`
+
+At the end, to compile automatically...
 
 `sudo ./compile.sh BOARD=aw-h6-tv BRANCH=current RELEASE=bullseye BUILD_MINIMAL=no BUILD_DESKTOP=yes KERNEL_ONLY=no KERNEL_CONFIGURE=no DESKTOP_ENVIRONMENT=xfce DESKTOP_ENVIRONMENT_CONFIG_NAME=config_base DESKTOP_APPGROUPS_SELECTED="browsers" COMPRESS_OUTPUTIMAGE=sha,gpg,img `
 
