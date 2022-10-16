@@ -57,7 +57,8 @@ Now you can do:
 
 `sudo apt update && sudo apt upgrade`
 
-* Hardware used to compile
+
+**Hardware used to compile**
 
 Ubuntu Jammy 22.11 in Virtualbox (windows)
 
@@ -65,6 +66,8 @@ To clean the space on the VM
 
 `rm -rf ~/.local/share/Trash`
 
+
+***
 
 # Armbian images for other SOCs
 
