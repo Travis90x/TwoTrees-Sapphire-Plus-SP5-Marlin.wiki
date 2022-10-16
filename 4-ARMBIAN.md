@@ -25,7 +25,7 @@ At the end, to compile automatically...
 
 `sudo ./compile.sh BOARD=aw-h6-tv BRANCH=current RELEASE=bullseye BUILD_MINIMAL=no BUILD_DESKTOP=yes KERNEL_ONLY=no KERNEL_CONFIGURE=no DESKTOP_ENVIRONMENT=xfce DESKTOP_ENVIRONMENT_CONFIG_NAME=config_base DESKTOP_APPGROUPS_SELECTED="browsers" COMPRESS_OUTPUTIMAGE=sha,gpg,img `
 
-Or to choose options manually
+Or choose options manually
 
 `sudo ./compile.sh`
 
@@ -47,11 +47,11 @@ Select:
 * Select the Software you want, but you can add them later.
 * OK
 
-Disable Armbian firmware updates to prevent Linux kernels that don't support Ethernet and Wifi hardware
+Disable Armbian firmware updates to prevent Linux kernels that doesn't support Ethernet and Wifi hardware.
 
 `sudo armbian-config`
 
-Select "System", "Freeze" , then select 2x "Freeze"
+Select "System", "Freeze", "Freeze".
 
 Now you can do:
 
