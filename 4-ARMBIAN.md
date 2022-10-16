@@ -26,6 +26,7 @@ At the end, to compile automatically...
 `sudo ./compile.sh BOARD=aw-h6-tv BRANCH=current RELEASE=bullseye BUILD_MINIMAL=no BUILD_DESKTOP=yes KERNEL_ONLY=no KERNEL_CONFIGURE=no DESKTOP_ENVIRONMENT=xfce DESKTOP_ENVIRONMENT_CONFIG_NAME=config_base DESKTOP_APPGROUPS_SELECTED="browsers" COMPRESS_OUTPUTIMAGE=sha,gpg,img `
 
 Or to choose options manually
+
 `sudo ./compile.sh`
 
 * Select:
@@ -45,7 +46,9 @@ Or to choose options manually
 * Select the Software you want, but you can add them later.
 * OK
 
+
 To clean space
+
 `rm -rf ~/.local/share/Trash`
 
 # Armbian images for other SOCs
