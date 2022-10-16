@@ -60,7 +60,8 @@ Now you can do:
 
 **Hardware used to compile**
 
-Ubuntu Jammy 22.11 in Virtualbox (windows)
+[Ubuntu Jammy 22.04](https://www.ubuntu-it.org/download) in Virtualbox (Windows 10)
+
 
 To clean the space on the VM 
 
