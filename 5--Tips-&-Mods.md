@@ -1,6 +1,20 @@
 # TIPS & MODS
 
-## Dryer DIY: cheap version
+##TMC2209 MKS V2.0
+
+https://3dwork.io/en/complete-guide-skr-v1-4-and-tmc2209/#Drivers_TMC2209_MKS_V20
+
+
+##TMC2209 hardware and Vref Calulation
+
+https://wiki.fysetc.com/Silent2209/
+
+
+##Motor 17HS4401S datasheet
+
+https://datasheetspdf.com/mobile/1310364/Handson/17HS4401S/1
+
+# Dryer DIY: cheap version
 
 [Filament Bunker video](https://www.youtube.com/watch?v=APSLy4t9weI&t=1308s)
 
