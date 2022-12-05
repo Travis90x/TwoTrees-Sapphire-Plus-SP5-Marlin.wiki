@@ -51,3 +51,16 @@ https://github.com/pappicio/plr-klipper
 
 https://github.com/pappicio/klipper-splash-creator/tree/main/WindowsApp1
 
+
+
+# Klipper issues 
+## No connection with Moonraker after updates
+If you update Kliper and Moonraker with Kiauh 
+in the folder 
+`printer_data/systemd`
+Check klipper.env
+
+For some reason you can end up with serial connection. 
+This needs to be changed back to UDS.
+
+KLIPPER_ARGS="/home/pi/klipper/klippy/klippy.py /home/pi/printer_data/config/printer.cfg -l /home/pi/printer_data/logs/klippy.log -a /tmp/klippy_uds"
