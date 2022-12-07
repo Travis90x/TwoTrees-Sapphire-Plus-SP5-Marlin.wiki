@@ -31,6 +31,9 @@ https://datasheetspdf.com/mobile/1310364/Handson/17HS4401S/1
 
 ## Pressure Advance
 
+[>Pressure Linear Advance<](https://ellis3dp.com/Pressure_Linear_Advance_Tool/)
+
+
 https://www.klipper3d.org/Pressure_Advance.html?h=pressu
 pressure_advance = <start> + <measured_height> * <factor>. 
 
