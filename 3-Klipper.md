@@ -34,10 +34,9 @@ and run the following command:
 
 Copy the file out/Robin_nano.bin to an SD card and then restart the printer with that SD card.
 
-[Download Robin_nano35.bin ready to flash](https://github.com/Travis90x/TwoTrees-Sapphire-Plus-SP5/blob/default/Klipper-Firmware/Robin_nano35.bin)
+[You can find Klipper v10/v11 Firmware ready to flash here](https://github.com/Travis90x/TwoTrees-Sapphire-Plus-SP5/tree/default/Klipper-Firmware)
 
  
-
 https://3dprintbeginner.com/how-to-install-klipper-on-sapphire-plus/
 
 https://makerme.blog/posts/installing-klipper-on-sapphire-plus/
