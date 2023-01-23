@@ -22,7 +22,7 @@ select the 28KiB bootloader,
 
 and serial on USART3 PB11/PB10 communication.
 
-Note that the "make flash" command does not work with MKS Robin boards.# Note that the "make flash" command does not work with MKS Robin boards.
+## Note that the "make flash" command does not work with MKS Robin boards.
 
 So run...
 
