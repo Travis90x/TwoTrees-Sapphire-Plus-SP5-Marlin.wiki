@@ -36,7 +36,7 @@ So run...
 
 and run the following command:
 
-`python3 ./scripts/update_mks_robin.py ./out/klipper.bin ./out/Robin_nano35.bin`
+`sudo python3 ./scripts/update_mks_robin.py ./out/klipper.bin ./out/Robin_nano35.bin`
 
 
 Copy the file out/Robin_nano.bin to an SD card and then restart the printer with that SD card.
