@@ -24,7 +24,7 @@ Format your MicroSD to FAT32 with a 4096 allocation unit size.
 - select Bootloader offset (28KiB bootloader)
 - Communication interface (Serial (on USART3 PB11/PB10))
 - (250000) Baud rate for serial port
-- (!PC6, !PD13) GPIO pins to set at micro-controller startup
+- (!PC6, !PD13) GPIO pins to set at micro-controller startup # to turn off display at startup
 
 Press Q to Quit and Y to save.
 
@@ -40,6 +40,8 @@ and run the following command:
 
 
 Copy the file out/Robin_nano.bin to an SD card and then restart the printer with that SD card.
+
+- Rename the firmware as Robin_nano35.bin if the TFT Display is connected, otherwhise rename it Robin_nano43.bin
 
 [You can find Klipper v10/v11 Firmware ready to flash here](https://github.com/Travis90x/TwoTrees-Sapphire-Plus-SP5/tree/default/Klipper-Firmware)
 
