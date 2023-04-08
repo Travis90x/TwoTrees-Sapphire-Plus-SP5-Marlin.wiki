@@ -21,14 +21,10 @@ Format your MicroSD to FAT32 with a 4096 allocation unit size.
 - Enable extra low-level configuration options
 - select Micro-controller Architecture (STMicroelectronics STM32)
 - Processor Model (STM32F103)
-
-`select Bootloader offset (28KiB bootloader) `
-
-`Communication interface (Serial (on USART3 PB11/PB10))`
-
-`(250000) Baud rate for serial port`
-
-`(!PC6, !PD13) GPIO pins to set at micro-controller startup`
+- select Bootloader offset (28KiB bootloader)
+- Communication interface (Serial (on USART3 PB11/PB10))
+- (250000) Baud rate for serial port
+- (!PC6, !PD13) GPIO pins to set at micro-controller startup
 
 Press Q to Quit and Y to save.
 
