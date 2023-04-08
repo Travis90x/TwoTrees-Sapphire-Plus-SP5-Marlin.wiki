@@ -18,11 +18,9 @@ Format your MicroSD to FAT32 with a 4096 allocation unit size.
 `sudo make menuconfig`
 
 
-`Enable extra low-level configuration options`
-
-`select Micro-controller Architecture (STMicroelectronics STM32)`
-
-`Processor Model (STM32F103)`
+- Enable extra low-level configuration options
+- select Micro-controller Architecture (STMicroelectronics STM32)
+- Processor Model (STM32F103)
 
 `select Bootloader offset (28KiB bootloader) `
 
