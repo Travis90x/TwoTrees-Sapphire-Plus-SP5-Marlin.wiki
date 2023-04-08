@@ -11,6 +11,7 @@ https://github.com/Klipper3d/klipper/blob/master/config/generic-mks-robin-nano-v
 
 ## Installing Klipper on Sapphire Plus (SP-5)
 
+Format your MicroSD to FAT32 with a 4096 allocation unit size.
 
 `cd klipper`
 
@@ -31,6 +32,7 @@ So run...
 and run the following command:
 
 `python3 ./scripts/update_mks_robin.py ./out/klipper.bin ./out/Robin_nano35.bin`
+
 
 Copy the file out/Robin_nano.bin to an SD card and then restart the printer with that SD card.
 
