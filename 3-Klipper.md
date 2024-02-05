@@ -24,7 +24,7 @@ Format your MicroSD to FAT32 with a 4096 allocation unit size.
 - select Bootloader offset (28KiB bootloader)
 - Communication interface (Serial (on USART3 PB11/PB10))
 - (250000) Baud rate for serial port
-- (!PC6, !PD13) GPIO pins to set at micro-controller startup # to turn off display at startup
+- (!PC6,!PD13) GPIO pins to set at micro-controller startup # to turn off display at startup
 
 Press Q to Quit and Y to save.
 
