@@ -11,45 +11,7 @@ https://github.com/Klipper3d/klipper/blob/master/config/generic-mks-robin-nano-v
 
 ## Installing Klipper on Sapphire Plus (SP-5)
 
-Format your MicroSD to FAT32 with a 4096 allocation unit size.
-
-`cd klipper`
-
-`sudo make menuconfig`
-
-
-- Enable extra low-level configuration options
-- select Micro-controller Architecture (STMicroelectronics STM32)
-- Processor Model (STM32F103)
-- select Bootloader offset (28KiB bootloader)
-- Communication interface (Serial (on USART3 PB11/PB10))
-- (250000) Baud rate for serial port
-- (!PC6,!PD13) GPIO pins to set at micro-controller startup # to turn off display at startup
-
-Press Q to Quit and Y to save.
-
-## Note that the "make flash" command does not work with MKS Robin boards.
-
-So run...
-
-`sudo make`
-
-and run the following command:
-
-`sudo python3 ./scripts/update_mks_robin.py ./out/klipper.bin ./out/Robin_nano35.bin`
-
-
-Copy the file /home/pi/klipper/out/Robin_nano35.bin to an SD card and then restart the printer with that SD card.
-
-- Rename the firmware as Robin_nano35.bin if the TFT Display is connected, otherwise rename it Robin_nano43.bin
-
-[You can find Klipper v10/v11 Firmware ready to flash here](https://github.com/Travis90x/TwoTrees-Sapphire-Plus-SP5/tree/default/Klipper-Firmware)
-
- 
-https://3dprintbeginner.com/how-to-install-klipper-on-sapphire-plus/
-
-https://makerme.blog/posts/installing-klipper-on-sapphire-plus/
-
+https://travis90x.altervista.org/compile-klipper-for-mcu/
 
 ## A simple print recovery system for Klipper
 
